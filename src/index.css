@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 97%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 18 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 60% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 30 10% 93%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 340 75% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 18 100% 50%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --price: 18 100% 50%;
+    --discount: 0 85% 50%;
+    --success: 142 70% 40%;
+    --success-foreground: 0 0% 100%;
+    --flash: 270 70% 55%;
+    --flash-foreground: 0 0% 100%;
+    --group: 340 75% 55%;
+    --group-foreground: 0 0% 100%;
+    --warning: 45 100% 50%;
+    --warning-foreground: 0 0% 15%;
+    --chat-sent: 142 50% 45%;
+    --chat-received: 0 0% 90%;
+    --gold: 40 90% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(18, 100%, 55%), hsl(30, 100%, 50%));
+    --gradient-flash: linear-gradient(135deg, hsl(270, 70%, 55%), hsl(290, 70%, 50%));
+    --gradient-group: linear-gradient(135deg, hsl(340, 75%, 55%), hsl(320, 70%, 50%));
+    --gradient-wallet: linear-gradient(135deg, hsl(40, 100%, 55%), hsl(18, 100%, 50%));
+    --gradient-seller: linear-gradient(135deg, hsl(18, 100%, 50%), hsl(280, 60%, 50%));
+    --gradient-header: linear-gradient(135deg, hsl(18, 100%, 50%), hsl(25, 100%, 55%));
+
+    --shadow-card: 0 2px 8px hsla(18, 100%, 50%, 0.12);
+    --shadow-lg: 0 4px 16px hsla(18, 100%, 50%, 0.18);
+    --shadow-button: 0 8px 24px hsla(18, 100%, 50%, 0.3);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-flash {
+    background: var(--gradient-flash);
+  }
+  .gradient-group {
+    background: var(--gradient-group);
+  }
+  .gradient-wallet {
+    background: var(--gradient-wallet);
+  }
+  .gradient-seller {
+    background: var(--gradient-seller);
+  }
+  .gradient-header {
+    background: var(--gradient-header);
+  }
+  .price-text {
+    @apply text-price font-black;
+  }
+  .discount-badge {
+    @apply bg-discount text-white font-bold px-2 py-0.5 rounded-full text-xs;
+  }
+  .text-price {
+    color: hsl(var(--price));
+  }
+  .text-discount {
+    color: hsl(var(--discount));
+  }
+  .text-success {
+    color: hsl(var(--success));
+  }
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+  .bg-success {
+    background-color: hsl(var(--success));
+  }
+  .bg-flash {
+    background-color: hsl(var(--flash));
+  }
+  .bg-warning {
+    background-color: hsl(var(--warning));
+  }
+  .bg-chat-sent {
+    background-color: hsl(var(--chat-sent));
+  }
+  .bg-chat-received {
+    background-color: hsl(var(--chat-received));
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-lg {
+    box-shadow: var(--shadow-lg);
+  }
+  .shadow-button {
+    box-shadow: var(--shadow-button);
+  }
+  .safe-bottom {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 80px);
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  .animate-wiggle {
+    animation: wiggle 1s ease-in-out infinite;
+  }
+  .animate-flash-badge {
+    animation: flash-badge 1.5s ease-in-out infinite;
+  }
+  .animate-shimmer {
+    animation: shimmer 2s linear infinite;
+    background-size: 200% 100%;
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+@keyframes flash-badge {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
