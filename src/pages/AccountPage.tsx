@@ -84,7 +84,7 @@ const AccountPage = () => {
       <div className="mx-4 mt-6">
         <button onClick={() => navigate('/seller')} className="w-full gradient-seller text-primary-foreground rounded-2xl p-4 text-left">
           <h3 className="font-bold text-base">🏪 Become a Seller</h3>
-          <p className="text-primary-foreground/80 text-xs mt-1">Start earning by selling on MABIA</p>
+          <p className="text-primary-foreground/80 text-xs mt-1">Start earning by selling on AfriCargo</p>
         </button>
       </div>
 
@@ -93,7 +93,7 @@ const AccountPage = () => {
         <button className="w-full flex items-center justify-center gap-2 text-destructive font-semibold py-3 border border-destructive/20 rounded-full">
           <LogOut size={18} /> Log Out
         </button>
-        <p className="text-center text-[10px] text-muted-foreground mt-4">MABIA v1.0.0</p>
+        <p className="text-center text-[10px] text-muted-foreground mt-4">AfriCargo v1.0.0</p>
       </div>
     </AppLayout>
   );

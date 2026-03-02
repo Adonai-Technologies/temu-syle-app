@@ -47,7 +47,7 @@ const Index = () => {
             <MapPin size={14} />
             <span className="text-xs font-medium">Accra, Ghana</span>
           </div>
-          <span className="text-primary-foreground text-sm font-bold tracking-wide">MABIA</span>
+          <span className="text-primary-foreground text-sm font-bold tracking-wide">AfriCargo</span>
         </div>
         <div
           onClick={() => navigate('/search')}

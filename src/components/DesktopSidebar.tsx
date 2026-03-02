@@ -19,7 +19,7 @@ const DesktopSidebar = () => {
   return (
     <aside className="hidden lg:flex flex-col w-64 fixed left-0 top-0 h-screen bg-card border-r border-border z-40">
       <div className="gradient-header px-6 py-5">
-        <span className="text-primary-foreground text-xl font-black tracking-wide">MABIA</span>
+        <span className="text-primary-foreground text-xl font-black tracking-wide">AfriCargo</span>
         <p className="text-primary-foreground/70 text-xs mt-0.5">Ghana's Marketplace</p>
       </div>
       <nav className="flex-1 py-4 px-3 space-y-1 overflow-y-auto">
@@ -49,7 +49,7 @@ const DesktopSidebar = () => {
         })}
       </nav>
       <div className="px-4 py-4 border-t border-border">
-        <p className="text-[10px] text-muted-foreground text-center">MABIA v1.0.0</p>
+        <p className="text-[10px] text-muted-foreground text-center">AfriCargo v1.0.0</p>
       </div>
     </aside>
   );
